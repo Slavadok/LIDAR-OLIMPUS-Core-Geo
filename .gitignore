@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.rpt
+*.out
+examples/before.inp
+examples/after.inp
+examples/demo.inp
+data/
+*.las
+*.tif
